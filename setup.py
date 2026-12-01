@@ -22,7 +22,7 @@ setup(
     packages=find_packages(),
     url="https://github.com/larsrollik/timefrequency",
     author="Lars B. Rollik",
-    author_email="L.B.Rollik@protonmail.com",
+    author_email="code@rollik.me",
     license=license_text,
     install_requires=[],
     extras_require={
